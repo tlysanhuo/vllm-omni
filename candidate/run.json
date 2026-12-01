@@ -1,0 +1,84 @@
+{
+  "mode": "fp8_load",
+  "upstream_sha": "1d34b7df58f068a37823ce154eee7af56acc7088",
+  "source_modified": false,
+  "torch": "2.14.0+cu130",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "simulated_allocator_limit_gib": 24.0,
+  "quantization": "DiffusionFp8Config",
+  "offload": {
+    "mode": "layer",
+    "components": [
+      "dit",
+      "text_encoder"
+    ]
+  },
+  "encoder_stages": [
+    {
+      "default_device": "cuda:0",
+      "before_gpu_allocated_gib": 0.07386398315429688,
+      "after_gpu_allocated_gib": 1.1976103782653809,
+      "parameter_bytes_by_device": {
+        "cuda:0": 1190533600,
+        "cpu": 50315658240
+      }
+    }
+  ],
+  "load_seconds": 157.2298377007246,
+  "status": "generated",
+  "offload_backend": "LayerWiseOffloadBackend",
+  "cases": [
+    {
+      "id": "warmup",
+      "width": 2048,
+      "height": 2048,
+      "seed": 0,
+      "seconds": 13.053763332776725,
+      "rgb_sha256": "aa68bbd45bb4dce58513c00cb8711f0c59737490586c91a360f7e6121e9b6fc1",
+      "prompt": "A documentary photograph of a red ceramic cup on a wooden table, soft window light, natural colors, detailed texture.",
+      "peak_allocated_gib": 7.285698413848877
+    },
+    {
+      "id": "t2i_2k",
+      "width": 2048,
+      "height": 2048,
+      "seed": 42,
+      "seconds": 5.091911954805255,
+      "rgb_sha256": "2e744f73b7d104dc15dc87d79109562496e6ec2ea921fd718fbf98d294704e4c",
+      "prompt": "A documentary photograph of a red ceramic cup on a wooden table, soft window light, natural colors, detailed texture.",
+      "peak_allocated_gib": 7.285698413848877
+    },
+    {
+      "id": "edit_2k",
+      "width": 2048,
+      "height": 2048,
+      "seed": 42,
+      "seconds": 6.218195992521942,
+      "rgb_sha256": "cc4b255bb2a63d01c23ba36da094e9b97d6cb484336ac5372a85a53c386e9274",
+      "prompt": "Edit <Picture 1>. The centered red square is now blue. Keep the background and composition unchanged.",
+      "peak_allocated_gib": 7.285698413848877
+    },
+    {
+      "id": "t2i_16mp",
+      "width": 4736,
+      "height": 3552,
+      "seed": 43,
+      "seconds": 10.519855697639287,
+      "rgb_sha256": "e66b5ee1624bbcd9f62888e0b6394565f04d92cd682c53f3eb7fe91ba842e680",
+      "prompt": "A documentary photograph of a red ceramic cup on a wooden table, soft window light, natural colors, detailed texture.",
+      "peak_allocated_gib": 7.285698413848877
+    },
+    {
+      "id": "edit_16mp",
+      "width": 4736,
+      "height": 3552,
+      "seed": 43,
+      "seconds": 11.868218874558806,
+      "rgb_sha256": "e4246f9770fc6e46104e9aabbf5732c38e44d00b7db4b3e57eca6f6d5f3f4325",
+      "prompt": "Edit <Picture 1>. The centered red square is now blue. Keep the background and composition unchanged.",
+      "peak_allocated_gib": 7.285698413848877
+    }
+  ],
+  "peak_gpu_allocated_gib": 7.285698413848877,
+  "total_seconds": 341.7805689852685
+}

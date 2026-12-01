@@ -1,0 +1,42 @@
+[
+  {
+    "case": "warmup",
+    "equal_rgb": true,
+    "hashes": [
+      "aa68bbd45bb4dce58513c00cb8711f0c59737490586c91a360f7e6121e9b6fc1",
+      "aa68bbd45bb4dce58513c00cb8711f0c59737490586c91a360f7e6121e9b6fc1"
+    ]
+  },
+  {
+    "case": "t2i_2k",
+    "equal_rgb": true,
+    "hashes": [
+      "2e744f73b7d104dc15dc87d79109562496e6ec2ea921fd718fbf98d294704e4c",
+      "2e744f73b7d104dc15dc87d79109562496e6ec2ea921fd718fbf98d294704e4c"
+    ]
+  },
+  {
+    "case": "edit_2k",
+    "equal_rgb": true,
+    "hashes": [
+      "cc4b255bb2a63d01c23ba36da094e9b97d6cb484336ac5372a85a53c386e9274",
+      "cc4b255bb2a63d01c23ba36da094e9b97d6cb484336ac5372a85a53c386e9274"
+    ]
+  },
+  {
+    "case": "t2i_16mp",
+    "equal_rgb": true,
+    "hashes": [
+      "e66b5ee1624bbcd9f62888e0b6394565f04d92cd682c53f3eb7fe91ba842e680",
+      "e66b5ee1624bbcd9f62888e0b6394565f04d92cd682c53f3eb7fe91ba842e680"
+    ]
+  },
+  {
+    "case": "edit_16mp",
+    "equal_rgb": true,
+    "hashes": [
+      "e4246f9770fc6e46104e9aabbf5732c38e44d00b7db4b3e57eca6f6d5f3f4325",
+      "e4246f9770fc6e46104e9aabbf5732c38e44d00b7db4b3e57eca6f6d5f3f4325"
+    ]
+  }
+]
